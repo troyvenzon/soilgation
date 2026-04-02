@@ -13,7 +13,7 @@ This project utilizes Arduino components to showcase the potential of automatic 
 - Best Group Presenters (Overall)
 - 2nd Best in Innovative Ideas (Overall)
 
-## Components Used
+## 🤖 Components Used
 > In this project, the soil moisture sensor was not used due to the fact that it uses a IR remote to control the dryness of soil.
 
 - Arduino Uno R3
@@ -27,7 +27,7 @@ This project utilizes Arduino components to showcase the potential of automatic 
 - IR Receiver
 - IR Remote
 
-## Usage
+## ✅ Usage
 > Before pasting this project, get the hex codes of your IR remote through another program as it will be essential for using the code.
 
 Once you have your hex codes, you can proceed to changing the definitions of pins. After that, find  
