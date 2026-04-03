@@ -14,7 +14,7 @@ This project utilizes Arduino components to showcase the potential of automatic 
 - 2nd Best in Innovative Ideas (Overall)
 
 ## 🤖 Components Used
-> In this project, the soil moisture sensor was not used due to the fact that it uses a IR remote to control the dryness of soil.
+> In this project, the soil moisture sensor is optional.
 
 - Arduino Uno R3
 - I2C LCD
